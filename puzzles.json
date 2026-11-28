@@ -2361,6 +2361,57 @@
           ]
         }
       ]
+    },
+    {
+      "id": "daily-2026-11-29",
+      "date": "2026-11-29",
+      "number": "046",
+      "groups": [
+        {
+          "id": "group-1",
+          "difficulty": 1,
+          "name": "Cast of Bareilly Ki Barfi ",
+          "items": [
+            "Kriti Sanon",
+            "Ayushmann Khurrana",
+            "Rajkummar Rao",
+            "Pankaj Tripathi"
+          ]
+        },
+        {
+          "id": "group-2",
+          "difficulty": 2,
+          "name": "Cast of Chupke Chupke ",
+          "items": [
+            "Amitabh Bachchan",
+            "Dharmendra",
+            "Jaya Bachchan",
+            "Sharmila Tagore"
+          ]
+        },
+        {
+          "id": "group-3",
+          "difficulty": 3,
+          "name": "Vishal-Shekhar Albums ",
+          "items": [
+            "Anjaana Anjaani",
+            "Ta Ra Rum Pum",
+            "Tashan",
+            "I Hate Luv Storys"
+          ]
+        },
+        {
+          "id": "group-4",
+          "difficulty": 4,
+          "name": "First Part of Bollywood Trilogies",
+          "items": [
+            "Dhoom",
+            "Koi… Mil Gaya",
+            "Murder",
+            "Sarkar"
+          ]
+        }
+      ]
     }
   ]
 }
