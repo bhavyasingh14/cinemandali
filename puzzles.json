@@ -2412,6 +2412,57 @@
           ]
         }
       ]
+    },
+    {
+      "id": "daily-2026-11-30",
+      "date": "2026-11-30",
+      "number": "047",
+      "groups": [
+        {
+          "id": "group-1",
+          "difficulty": 1,
+          "name": "Cast of Hum Aapke Hain Koun..! ",
+          "items": [
+            "Salman Khan",
+            "Madhuri Dixit",
+            "Renuka Shahane",
+            "Mohnish Bahl"
+          ]
+        },
+        {
+          "id": "group-2",
+          "difficulty": 2,
+          "name": "Historical Dramas",
+          "items": [
+            "Jodhaa Akbar",
+            "Panipat",
+            "Samrat Prithviraj",
+            "Ponniyin Selvan: I"
+          ]
+        },
+        {
+          "id": "group-3",
+          "difficulty": 3,
+          "name": "Songs written by Piyush Mishra",
+          "items": [
+            "Ik Bagal",
+            "Husna",
+            "Aaja Nachle",
+            "Aarambh"
+          ]
+        },
+        {
+          "id": "group-4",
+          "difficulty": 4,
+          "name": "Films built around a journey shared by the two leads",
+          "items": [
+            "Dil Hai Ke Manta Nahin",
+            "Jab We Met",
+            "Qarib Qarib Singlle",
+            "Jab Harry Met Sejal"
+          ]
+        }
+      ]
     }
   ]
 }
