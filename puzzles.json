@@ -2463,6 +2463,57 @@
           ]
         }
       ]
+    },
+    {
+      "id": "daily-2026-12-01",
+      "date": "2026-12-01",
+      "number": "048",
+      "groups": [
+        {
+          "id": "group-1",
+          "difficulty": 1,
+          "name": "Films ft. Rishi Kapoor",
+          "items": [
+            "Bobby",
+            "Karz",
+            "Chandni",
+            "102 Not Out"
+          ]
+        },
+        {
+          "id": "group-2",
+          "difficulty": 2,
+          "name": "Songs from the Medley in Mujhse Dosti Karoge",
+          "items": [
+            "Jhooth Bole Kauva Kaate",
+            "Le Jayenge Le Jayenge",
+            "Main Nikla Gaddi Leke",
+            "Aaj Kal Tere Mere Pyar Ke Charche"
+          ]
+        },
+        {
+          "id": "group-3",
+          "difficulty": 3,
+          "name": "Movies with 12 in the title",
+          "items": [
+            "Do Ankhen Barah Hath",
+            "12 O'Clock",
+            "12th Fail",
+            "Barah Aana"
+          ]
+        },
+        {
+          "id": "group-4",
+          "difficulty": 4,
+          "name": "Music Composers of the Soundtrack Album from Animal",
+          "items": [
+            "Pritam",
+            "Shreyas Puranik",
+            "Manan Bhardwaj",
+            "Vishal Mishra"
+          ]
+        }
+      ]
     }
   ]
 }
