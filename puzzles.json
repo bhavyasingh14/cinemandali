@@ -2514,6 +2514,57 @@
           ]
         }
       ]
+    },
+    {
+      "id": "daily-2026-12-02",
+      "date": "2026-12-02",
+      "number": "049",
+      "groups": [
+        {
+          "id": "group-1",
+          "difficulty": 1,
+          "name": "Cast of Dev.D",
+          "items": [
+            "Abhay Deol",
+            "Mahie Gill",
+            "Kalki Koechlin",
+            "Dibyendu Bhattacharya"
+          ]
+        },
+        {
+          "id": "group-2",
+          "difficulty": 2,
+          "name": "Songs sung by Shafqat Amanat Ali Khan",
+          "items": [
+            "Mitwa",
+            "Tu Hi Mera",
+            "Teri Jhuki Nazar",
+            "Tere Naina"
+          ]
+        },
+        {
+          "id": "group-3",
+          "difficulty": 3,
+          "name": "Films ft. Vidya Balan",
+          "items": [
+            "Kahaani",
+            "Kismat Konnection",
+            "The Dirty Picture",
+            "Tumhari Sulu"
+          ]
+        },
+        {
+          "id": "group-4",
+          "difficulty": 4,
+          "name": "Film Titles with Card Playing terms",
+          "items": [
+            "Jackpot",
+            "King",
+            "Queen",
+            "Joker"
+          ]
+        }
+      ]
     }
   ]
 }
