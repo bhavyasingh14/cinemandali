@@ -2565,6 +2565,57 @@
           ]
         }
       ]
+    },
+    {
+      "id": "daily-2026-12-03",
+      "date": "2026-12-03",
+      "number": "050",
+      "groups": [
+        {
+          "id": "group-1",
+          "difficulty": 1,
+          "name": "Cast of Good Newwz",
+          "items": [
+            "Akshay Kumar",
+            "Kareena Kapoor Khan",
+            "Diljit Dosanjh",
+            "Kiara Advani"
+          ]
+        },
+        {
+          "id": "group-2",
+          "difficulty": 2,
+          "name": "Songs by Usha Uthup",
+          "items": [
+            "Ramba Ho Ho Ho",
+            "Darling",
+            "Hari Om Hari",
+            "Auva Auva Koi Yahan Nache"
+          ]
+        },
+        {
+          "id": "group-3",
+          "difficulty": 3,
+          "name": "Films ft. Konkona Sen Sharma ",
+          "items": [
+            "Wake Up Sid",
+            "Life in a... Metro",
+            "Dolly Kitty Aur Woh Chamakte Sitare",
+            "Mr. and Mrs. Iyer"
+          ]
+        },
+        {
+          "id": "group-4",
+          "difficulty": 4,
+          "name": "Laal _________",
+          "items": [
+            "Peeli Ankhiyaan",
+            "Pari",
+            "Ishq",
+            "Dupatta"
+          ]
+        }
+      ]
     }
   ]
 }
