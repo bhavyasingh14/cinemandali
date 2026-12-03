@@ -2616,6 +2616,57 @@
           ]
         }
       ]
+    },
+    {
+      "id": "daily-2026-12-04",
+      "date": "2026-12-04",
+      "number": "051",
+      "groups": [
+        {
+          "id": "group-1",
+          "difficulty": 1,
+          "name": "Cast of Raanjhanaa",
+          "items": [
+            "Dhanush",
+            "Sonam Kapoor",
+            "Swara Bhasker",
+            "Mohammed Zeeshan Ayyub"
+          ]
+        },
+        {
+          "id": "group-2",
+          "difficulty": 2,
+          "name": "Films ft. Saif Ali Khan and Deepika Padukone",
+          "items": [
+            "Love Aaj Kal",
+            "Cocktail",
+            "Race 2",
+            "Aarakshan"
+          ]
+        },
+        {
+          "id": "group-3",
+          "difficulty": 3,
+          "name": "Superheroes from Indian Films",
+          "items": [
+            "Bhavesh Joshi",
+            "Minnal Murali",
+            "Krrish",
+            "G.One"
+          ]
+        },
+        {
+          "id": "group-4",
+          "difficulty": 4,
+          "name": "Directorial Debuts of Actors",
+          "items": [
+            "U Me Aur Hum",
+            "Madgaon Express",
+            "A Death in the Gunj",
+            "Taare Zameen Par"
+          ]
+        }
+      ]
     }
   ]
 }
