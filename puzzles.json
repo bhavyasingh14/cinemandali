@@ -2667,6 +2667,57 @@
           ]
         }
       ]
+    },
+    {
+      "id": "daily-2026-12-05",
+      "date": "2026-12-05",
+      "number": "052",
+      "groups": [
+        {
+          "id": "group-1",
+          "difficulty": 1,
+          "name": "Cast of Shiddat",
+          "items": [
+            "Sunny Kaushal",
+            "Radhika Madan",
+            "Mohit Raina",
+            "Diana Penty"
+          ]
+        },
+        {
+          "id": "group-2",
+          "difficulty": 2,
+          "name": "Cast of Vikram Vedha",
+          "items": [
+            "Saif Ali Khan",
+            "Hrithik Roshan",
+            "Radhika Apte",
+            "Rohit Saraf"
+          ]
+        },
+        {
+          "id": "group-3",
+          "difficulty": 3,
+          "name": "Hindi Adaptations of English Films",
+          "items": [
+            "Dil Bechara",
+            "Bang Bang!",
+            "Laal Singh Chaddha",
+            "Players"
+          ]
+        },
+        {
+          "id": "group-4",
+          "difficulty": 4,
+          "name": "Chapters from Dhurandhar",
+          "items": [
+            "The Jinn",
+            "Et tu Brutus",
+            "Bullets and Roses",
+            "The Devil's Guardian"
+          ]
+        }
+      ]
     }
   ]
 }
