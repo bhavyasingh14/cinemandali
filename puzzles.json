@@ -2718,6 +2718,57 @@
           ]
         }
       ]
+    },
+    {
+      "id": "daily-2026-12-06",
+      "date": "2026-12-06",
+      "number": "053",
+      "groups": [
+        {
+          "id": "group-1",
+          "difficulty": 1,
+          "name": "Cast of Pati Patni Aur Woh ",
+          "items": [
+            "Kartik Aaryan",
+            "Bhumi Pednekar",
+            "Ananya Panday",
+            "Aparshakti Khurana"
+          ]
+        },
+        {
+          "id": "group-2",
+          "difficulty": 2,
+          "name": "Movie Titles with Train Names",
+          "items": [
+            "Chennai Express",
+            "Kabul Express",
+            "Calcutta Mail",
+            "Heer Express"
+          ]
+        },
+        {
+          "id": "group-3",
+          "difficulty": 3,
+          "name": "Anil Kapoor-Sridevi Co Starrers",
+          "items": [
+            "Judaai",
+            "Lamhe",
+            "Mr. India",
+            "Laadla"
+          ]
+        },
+        {
+          "id": "group-4",
+          "difficulty": 4,
+          "name": "Cross-Border Romance Films",
+          "items": [
+            "Veer-Zaara",
+            "Gadar: Ek Prem Katha",
+            "Main Vaapas Aaunga",
+            "Refugee"
+          ]
+        }
+      ]
     }
   ]
 }
