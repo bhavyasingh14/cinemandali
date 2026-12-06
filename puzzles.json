@@ -2769,6 +2769,57 @@
           ]
         }
       ]
+    },
+    {
+      "id": "daily-2026-12-07",
+      "date": "2026-12-07",
+      "number": "054",
+      "groups": [
+        {
+          "id": "group-1",
+          "difficulty": 1,
+          "name": "Cast of Kalank",
+          "items": [
+            "Varun Dhawan",
+            "Alia Bhatt",
+            "Aditya Roy Kapur",
+            "Sonakshi Sinha"
+          ]
+        },
+        {
+          "id": "group-2",
+          "difficulty": 2,
+          "name": " Characters from Dhamaal ",
+          "items": [
+            "Deshbandhu Roy",
+            "Boman",
+            "Adi",
+            "Manav"
+          ]
+        },
+        {
+          "id": "group-3",
+          "difficulty": 3,
+          "name": "Abhishek Kapoor Directorials",
+          "items": [
+            "Rock On!!",
+            "Kai Po Che!",
+            "Fitoor",
+            "Kedarnath"
+          ]
+        },
+        {
+          "id": "group-4",
+          "difficulty": 4,
+          "name": "First Words of Popular Yo Yo Honey Singh Songs",
+          "items": [
+            "Brown",
+            "Dope",
+            "High",
+            "Love"
+          ]
+        }
+      ]
     }
   ]
 }
