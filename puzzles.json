@@ -2820,6 +2820,57 @@
           ]
         }
       ]
+    },
+    {
+      "id": "daily-2026-12-08",
+      "date": "2026-12-08",
+      "number": "055",
+      "groups": [
+        {
+          "id": "group-1",
+          "difficulty": 1,
+          "name": "Cast of Fukrey",
+          "items": [
+            "Pulkit Samrat",
+            "Ali Fazal",
+            "Manjot Singh",
+            "Varun Sharma"
+          ]
+        },
+        {
+          "id": "group-2",
+          "difficulty": 2,
+          "name": "Films ft. Sharmila Tagore",
+          "items": [
+            "Aradhana",
+            "An Evening In Paris",
+            "Amar Prem",
+            "Kashmir Ki Kali"
+          ]
+        },
+        {
+          "id": "group-3",
+          "difficulty": 3,
+          "name": "Love __________",
+          "items": [
+            "Aaj Kal",
+            "Story 2050",
+            "Per Square Foot",
+            "Ke Liye Kuch Bhi Karega"
+          ]
+        },
+        {
+          "id": "group-4",
+          "difficulty": 4,
+          "name": "References to the Climax of Welcome",
+          "items": [
+            "Globe",
+            "Cabin on a Cliff",
+            "Pass the Parcel",
+            "Beehive"
+          ]
+        }
+      ]
     }
   ]
 }
