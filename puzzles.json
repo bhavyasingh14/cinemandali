@@ -2871,6 +2871,57 @@
           ]
         }
       ]
+    },
+    {
+      "id": "daily-2026-12-09",
+      "date": "2026-12-09",
+      "number": "056",
+      "groups": [
+        {
+          "id": "group-1",
+          "difficulty": 1,
+          "name": "Characters from Chhichhore ",
+          "items": [
+            "Sexa",
+            "Acid",
+            "Mummy",
+            "Derek"
+          ]
+        },
+        {
+          "id": "group-2",
+          "difficulty": 2,
+          "name": "Aditya Chopra Directorials ",
+          "items": [
+            "Dilwale Dulhania Le Jayenge",
+            "Mohabbatein",
+            "Rab Ne Bana Di Jodi",
+            "Befikre"
+          ]
+        },
+        {
+          "id": "group-3",
+          "difficulty": 3,
+          "name": "Characters Who Head Educational Institutions",
+          "items": [
+            "Viru Sahastrabuddhe",
+            "Narayan Shankar",
+            "Principal Malhotra",
+            "Yoginder Vashisht"
+          ]
+        },
+        {
+          "id": "group-4",
+          "difficulty": 4,
+          "name": "Debut Films of Child Actors as Leads",
+          "items": [
+            "Rangeela",
+            "Kalyug",
+            "Rickshawala",
+            "Solva Sawan"
+          ]
+        }
+      ]
     }
   ]
 }
