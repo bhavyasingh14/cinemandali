@@ -2922,6 +2922,57 @@
           ]
         }
       ]
+    },
+    {
+      "id": "daily-2026-12-10",
+      "date": "2026-12-10",
+      "number": "057",
+      "groups": [
+        {
+          "id": "group-1",
+          "difficulty": 1,
+          "name": "Films ft. Sunny Deol",
+          "items": [
+            "Ghayal",
+            "Ghatak",
+            "Damini",
+            "Indian"
+          ]
+        },
+        {
+          "id": "group-2",
+          "difficulty": 2,
+          "name": "Whodunit Movies",
+          "items": [
+            "Gumnaam",
+            "Ittefaq",
+            "Badla",
+            "Talaash: The Answer Lies Within"
+          ]
+        },
+        {
+          "id": "group-3",
+          "difficulty": 3,
+          "name": "Anees Bazmee Directorials",
+          "items": [
+            "Singh Is Kinng",
+            "Ready",
+            "Mubarakan",
+            "No Problem"
+          ]
+        },
+        {
+          "id": "group-4",
+          "difficulty": 4,
+          "name": "Buddy Cop Films",
+          "items": [
+            "Dishoom",
+            "Main Khiladi Tu Anari",
+            "Aakrosh",
+            "Bade Miyan Chote Miyan"
+          ]
+        }
+      ]
     }
   ]
 }
