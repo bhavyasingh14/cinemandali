@@ -1,0 +1,30 @@
+CineMandali — repair for the existing static website
+
+Observed in cm-livetest at commit c9d810c6:
+- The root index.html contains the Privacy page instead of the game.
+- The archive/, about/ and privacy/ folders are missing.
+- The Privacy page links ../fonts.css from the root, so styles resolve outside the repository URL.
+- The query-date change in app.js is already correct.
+
+This package restores the game homepage from your current cinemandali source, fixes its head/body order and unclosed h1, adds relative navigation, and puts the three supporting pages in their proper folders. The app.js is the same as the already-patched cm-livetest app.js. No puzzle data, core rules, original game CSS, fonts or images are replaced.
+
+Upload to cm-livetest first:
+1. Extract this ZIP.
+2. In cm-livetest on GitHub, use Add file > Upload files.
+3. Drag these SIX top-level items into the upload area: index.html, app.js, cm-pages.css, archive (the whole folder), about (the whole folder), privacy (the whole folder).
+4. Before committing, check that the upload list includes archive/index.html, about/index.html and privacy/index.html. The root index.html must be the game page. Do not upload the three subfolder index.html files separately into the root.
+5. Commit to the demo publishing branch. Keep its Pages source as Deploy from a branch, main, /(root).
+6. Delete the CNAME file from cm-livetest only if it still says cinemandali.org. Keep the demo Custom domain empty. Leave CNAME, DNS and domain settings in the main repository unchanged.
+7. Wait for the Pages deployment, refresh the demo, and test all three new pages and two archive dates.
+
+Checks completed on an isolated copy using the actual repository app.js, core.js and 56 dated puzzles:
+- Root homepage includes the game and app.js, with working local asset paths.
+- All four HTML pages have unique IDs and their local links, fonts, images and CSS resolve.
+- The game loads the real 9 December 2026 board and sixteen cards in the runtime harness.
+- Two archive dates load; solving four groups, results, copy and progress restoration work in the runtime harness.
+- The archive lists 56 released puzzles, filters by month, reads completion, handles blocked storage and retries failed fetches.
+- Root-domain and project-subdirectory archive URLs resolve correctly.
+
+These are local automated checks. The corrected files have not been published or verified on the live demo. The browser inspection confirmed the current Privacy homepage and archive 404. No remote repository or production setting has been changed.
+
+Before any production merge, verify the repaired demo in an actual browser. Keep this update separate from daily puzzle changes.

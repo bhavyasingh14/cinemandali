@@ -20,8 +20,15 @@
 
   gtag('config', 'G-KF1X0GDH5X');
 </script>
+<style>
+    .masthead nav { flex-wrap: wrap; justify-content: flex-end; }
+    .masthead a.text-button { text-decoration: none; }
+    .page-footer { flex-wrap: wrap; }
+    .page-footer .site-links { display: flex; flex-wrap: wrap; gap: 14px; }
+    .page-footer .footer-credit { display: block; margin-top: 4px; }
+  </style>
+</head>
 <body>
-  </head>
   <svg class="icon-sprite" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"><defs>
     <symbol id="i-reel" viewBox="0 0 32 32"><circle cx="16" cy="16" r="13"/><circle cx="16" cy="16" r="2"/><circle cx="16" cy="8" r="3"/><circle cx="8.5" cy="18.5" r="3"/><circle cx="23.5" cy="18.5" r="3"/><path d="M18 29h11"/></symbol>
     <symbol id="i-shuffle" viewBox="0 0 24 24"><path d="M3 6h3c5 0 7 12 12 12h3m-4-4 4 4-4 4M3 18h3c2.5 0 4.5-3 6-6s3.5-6 6-6h3m-4-4 4 4-4 4"/></symbol>
@@ -39,7 +46,8 @@
     <span class="masthead-caption">FOR THE LOVE OF CINEMA</span>
     <nav aria-label="Game navigation">
       <button class="text-button how-button" data-open="rulesDialog">How to play <span class="question-mark">?</span></button>
-      <button class="text-button" data-open="archiveDialog" title="Puzzle archive"> Archive </button>
+      <a class="text-button" href="./archive/">Archive</a>
+      <a class="text-button" href="./about/">About</a>
       <button class="icon-button" data-open="statsDialog" aria-label="Your statistics" title="Your statistics"><svg><use href="#i-stats"/></svg></button>
       <a
   class="icon-button instagram-link"
@@ -62,7 +70,7 @@
     <div class="ambient-cinema" aria-hidden="true"><img class="ambient-poster ambient-left" src="assets/sholay.jpg" alt="" width="891" height="1200"><img class="ambient-poster ambient-right" src="assets/mughal-e-azam.jpg" alt="" width="741" height="1103"></div>
     <section class="hero" aria-labelledby="pageTitle">
       <div class="eyebrow"><span class="live-dot"></span> THE DAILY SHOW <span class="small-star">✳</span> ONE PUZZLE. MANY PLOT TWISTS.</div>
-      <div class="title-wrap"><h1 id="pageTitle">Cine <em>Mandali</em><span class="title-dot">.</span></div>
+      <div class="title-wrap"><h1 id="pageTitle">Cine <em>Mandali</em><span class="title-dot">.</span></h1></div>
       <p>Sixteen cards. Four hidden connections.<br class="mobile-break"> Put your inner film buff to work.</p>
     </section>
 
@@ -140,7 +148,11 @@
         <div class="film-caption"><span class="caption-line"></span> PICTURE ABHI BAAKI HAI.</div>
       </aside>
     </div>
-    <footer class="page-footer"><span>A small daily ritual for big cinema people.</span><button data-open="creditsDialog">From the poster wall <svg><use href="#i-arrow"/></svg></button></footer>
+    <footer class="page-footer">
+      <div><span>A small daily ritual for big cinema people.</span><span class="footer-credit">Curated by Bhavya and Kostuv</span></div>
+      <nav class="site-links" aria-label="Footer"><a href="./archive/">Archive</a><a href="./about/">About</a><a href="./privacy/">Privacy</a></nav>
+      <button data-open="creditsDialog">From the poster wall <svg><use href="#i-arrow"/></svg></button>
+    </footer>
   </main>
 
   <dialog id="rulesDialog" class="modal"><div class="dialog-top"><span class="eyebrow">BEFORE THE FIRST TAKE</span><button class="icon-button close-dialog" aria-label="Close instructions"><svg><use href="#i-close"/></svg></button></div><h2>Here's the plot.</h2><p>Sixteen cards are hiding four connections. Find all four to finish the show.</p><ol class="rules-list"><li><span>01</span><div><b>Pick four cards.</b><p>They might share a director, a character name, a title pattern, or something a little less obvious.</p></div></li><li><span>02</span><div><b>Make the connection.</b><p>Submit your selection. A correct group reveals what brings the cards together.</p></div></li><li><span>03</span><div><b>Mind your retakes.</b><p>You get four incorrect guesses. A “one card away” message means three of your choices belong together. Repeating a guess costs no retake.</p></div></li></ol><div class="difficulty-key"><span>More straightforward</span><div><i class="yellow" style="background: #DE7272 !important;"></i><i class="green" style="background: #FFCA88 !important;"></i><i class="blue" style="background: #FFF6A9 !important;"></i><i class="purple" style="background: #B4E4D6 !important;"></i></div><span>More twisty</span></div><p class="fine-print">One fresh puzzle at midnight, India time. Your progress saves on this device. Use Enter to submit four selected cards.</p><button class="button button-primary full-width close-dialog">Roll camera <svg><use href="#i-arrow"/></svg></button></dialog>
