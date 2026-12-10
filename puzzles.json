@@ -1085,7 +1085,8 @@
             "Wanted"
           ]
         }
-      ]
+      ],
+      "dailyMessage": "Thank you to Harshita for the suggestion about Welcome."
     },
     {
       "id": "daily-2026-11-04",
@@ -1238,7 +1239,8 @@
             "Chain Kulii Ki Main Kulii"
           ]
         }
-      ]
+      ],
+      "dailyMessage": "We just really like cricket! :P"
     },
     {
       "id": "daily-2026-11-07",
@@ -2973,6 +2975,58 @@
           ]
         }
       ]
+    },
+    {
+      "id": "daily-2026-12-11",
+      "date": "2026-12-11",
+      "number": "058",
+      "groups": [
+        {
+          "id": "group-1",
+          "difficulty": 1,
+          "name": "Films ft. Dilip Kumar",
+          "items": [
+            "Mughal-E-Azam",
+            "Ganga Jamuna",
+            "Ram aur Shyam",
+            "Naya Daur"
+          ]
+        },
+        {
+          "id": "group-2",
+          "difficulty": 2,
+          "name": "Songs written by Sahir Ludhianvi",
+          "items": [
+            "Abhi Na Jao Chhod Kar",
+            "Kabhi Kabhie Mere Dil Mein",
+            "Kehdoon Tumhen Ya Chup Rahun",
+            "Udein Jab Jab Zulfen Teri"
+          ]
+        },
+        {
+          "id": "group-3",
+          "difficulty": 3,
+          "name": "Films directed by Laxman Utekar",
+          "items": [
+            "Mimi",
+            "Eetha",
+            "Luka Chhupi",
+            "Zara Hatke Zara Bachke"
+          ]
+        },
+        {
+          "id": "group-4",
+          "difficulty": 4,
+          "name": "Films that were first of a kind ",
+          "items": [
+            "Alam Ara",
+            "Kisan Kanya",
+            "Raja Harishchandra",
+            "Mother India"
+          ]
+        }
+      ],
+      "dailyMessage": "Alam Ara is regarded as the first sound film of India. \nKisan Kanya is the first Hindi color movie. \nMother India was India's first Oscar submission. \nRaja Harishchandra is the first full-length Indian feature film.\nAnd, it is Dilip Kumar's birth anniversary on 11 December."
     }
   ]
 }
