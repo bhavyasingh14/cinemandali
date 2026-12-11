@@ -3027,6 +3027,57 @@
         }
       ],
       "dailyMessage": "Alam Ara is regarded as the first sound film of India. \nKisan Kanya is the first Hindi color movie. \nMother India was India's first Oscar submission. \nRaja Harishchandra is the first full-length Indian feature film.\nAnd, it is Dilip Kumar's birth anniversary on 11 December."
+    },
+    {
+      "id": "daily-2026-12-12",
+      "date": "2026-12-12",
+      "number": "059",
+      "groups": [
+        {
+          "id": "group-1",
+          "difficulty": 1,
+          "name": "Cast of Race",
+          "items": [
+            "Saif Ali Khan",
+            "Akshaye Khanna",
+            "Bipasha Basu",
+            "Katrina Kaif"
+          ]
+        },
+        {
+          "id": "group-2",
+          "difficulty": 2,
+          "name": "Movies ft. Rajinikanth",
+          "items": [
+            "Baashha",
+            "Jailer",
+            "Sivaji",
+            "Enthiran"
+          ]
+        },
+        {
+          "id": "group-3",
+          "difficulty": 3,
+          "name": "Movies where a main character works for NASA or ISRO",
+          "items": [
+            "Swades",
+            "Jaan-E-Mann",
+            "Mission Mangal",
+            "Rocketry: The Nambi Effect"
+          ]
+        },
+        {
+          "id": "group-4",
+          "difficulty": 4,
+          "name": "Movies ft. Kapil Sharma ",
+          "items": [
+            "Kis Kisko Pyaar Karoon",
+            "Firangi",
+            "Zwigato",
+            "Daadi Ki Shaadi"
+          ]
+        }
+      ]
     }
   ]
 }
