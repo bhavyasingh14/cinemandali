@@ -3120,16 +3120,16 @@
         {
           "id": "group-4",
           "difficulty": 4,
-          "name": "Hindi Films with Cameos from Hollywood Actors",
+          "name": "Hindi Films with Cameos from Hollywood Celebrities",
           "items": [
             "Kambakkht Ishq",
             "Student of the Year 2",
             "Namastey London",
-            "Teen Patti"
+            "Liger"
           ]
         }
       ],
-      "dailyMessage": "Sylvester Stallone featured in Kambakkht Ishq\nWill Smith featured in Student of the Year 2\nClive Standen featured in Namastey London\nBen Kingsley featured in Teen Patti"
+      "dailyMessage": "Sylvester Stallone featured in Kambakkht Ishq\nWill Smith featured in Student of the Year 2\nClive Standen featured in Namastey London\nMike Tyson featured in Liger"
     }
   ]
 }
