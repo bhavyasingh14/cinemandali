@@ -3078,6 +3078,58 @@
           ]
         }
       ]
+    },
+    {
+      "id": "daily-2026-12-13",
+      "date": "2026-12-13",
+      "number": "060",
+      "groups": [
+        {
+          "id": "group-1",
+          "difficulty": 1,
+          "name": "Movies ft. Rani Mukerji",
+          "items": [
+            "Mardaani",
+            "Chalte Chalte",
+            "Hum Tum",
+            "Saathiya"
+          ]
+        },
+        {
+          "id": "group-2",
+          "difficulty": 2,
+          "name": "Cast of Khakee",
+          "items": [
+            "Amitabh Bachchan",
+            "Akshay Kumar",
+            "Ajay Devgn",
+            "Aishwarya Rai Bachchan"
+          ]
+        },
+        {
+          "id": "group-3",
+          "difficulty": 3,
+          "name": "Films set in Chambal",
+          "items": [
+            "Paan Singh Tomar",
+            "Sonchiriya",
+            "Bandit Queen",
+            "Dacait"
+          ]
+        },
+        {
+          "id": "group-4",
+          "difficulty": 4,
+          "name": "Hindi Films with Cameos from Hollywood Actors",
+          "items": [
+            "Kambakkht Ishq",
+            "Student of the Year 2",
+            "Namastey London",
+            "Teen Patti"
+          ]
+        }
+      ],
+      "dailyMessage": "Sylvester Stallone featured in Kambakkht Ishq\nWill Smith featured in Student of the Year 2\nClive Standen featured in Namastey London\nBen Kingsley featured in Teen Patti"
     }
   ]
 }
