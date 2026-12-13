@@ -3130,6 +3130,57 @@
         }
       ],
       "dailyMessage": "Sylvester Stallone featured in Kambakkht Ishq\nWill Smith featured in Student of the Year 2\nClive Standen featured in Namastey London\nMike Tyson featured in Liger"
+    },
+    {
+      "id": "daily-2026-12-14",
+      "date": "2026-12-14",
+      "number": "061",
+      "groups": [
+        {
+          "id": "group-1",
+          "difficulty": 1,
+          "name": "Characters from Kabhi Khushi Kabhie Gham...",
+          "items": [
+            "Anjali",
+            "Rahul",
+            "Pooja",
+            "Rohan"
+          ]
+        },
+        {
+          "id": "group-2",
+          "difficulty": 2,
+          "name": "Cast of Chandni",
+          "items": [
+            "Sridevi",
+            "Rishi Kapoor",
+            "Vinod Khanna",
+            "Waheeda Rehman"
+          ]
+        },
+        {
+          "id": "group-3",
+          "difficulty": 3,
+          "name": "Films directed by Shyam Benegal",
+          "items": [
+            "Suraj Ka Satvan Ghoda",
+            "Mandi",
+            "Nishant",
+            "Manthan"
+          ]
+        },
+        {
+          "id": "group-4",
+          "difficulty": 4,
+          "name": "Actors who have played ranbir kapoor's father",
+          "items": [
+            "Anupam Kher",
+            "Farooq Sheikh",
+            "Paresh Rawal",
+            "Anil Kapoor"
+          ]
+        }
+      ]
     }
   ]
 }
