@@ -3181,6 +3181,57 @@
           ]
         }
       ]
+    },
+    {
+      "id": "daily-2026-12-15",
+      "date": "2026-12-15",
+      "number": "062",
+      "groups": [
+        {
+          "id": "group-1",
+          "difficulty": 1,
+          "name": "Songs sung by Sukhwinder Singh",
+          "items": [
+            "Chaiyya Chaiyya",
+            "Haule Haule",
+            "Ramta Jogi",
+            "Dil Haara"
+          ]
+        },
+        {
+          "id": "group-2",
+          "difficulty": 2,
+          "name": "Cast of Phata Poster Nikhla Hero",
+          "items": [
+            "Shahid Kapoor",
+            "Ileana D’Cruz",
+            "Padmini Kolhapure",
+            "Darshan Jariwala"
+          ]
+        },
+        {
+          "id": "group-3",
+          "difficulty": 3,
+          "name": "Actresses who have played gangsters",
+          "items": [
+            "Shraddha Kapoor",
+            "Kangana Ranaut",
+            "Richa Chadha",
+            "Shabana Azmi"
+          ]
+        },
+        {
+          "id": "group-4",
+          "difficulty": 4,
+          "name": "Actors who have played the role of a chef",
+          "items": [
+            "Rajesh Khanna",
+            "Amitabh Bachchan",
+            "Saif Ali Khan",
+            "Aditya Roy Kapur"
+          ]
+        }
+      ]
     }
   ]
 }
