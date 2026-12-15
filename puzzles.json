@@ -3232,6 +3232,58 @@
           ]
         }
       ]
+    },
+    {
+      "id": "daily-2026-12-16",
+      "date": "2026-12-16",
+      "number": "063",
+      "groups": [
+        {
+          "id": "group-1",
+          "difficulty": 1,
+          "name": "Cast of Teri Baaton Mein Aisa Uljha Jiya",
+          "items": [
+            "Shahid Kapoor",
+            "Kriti Sanon",
+            "Dharmendra",
+            "Dimple Kapadia"
+          ]
+        },
+        {
+          "id": "group-2",
+          "difficulty": 2,
+          "name": "Cast of Super Nani ",
+          "items": [
+            "Rekha",
+            "Randhir Kapoor",
+            "Sharman Joshi",
+            "Anupam Kher"
+          ]
+        },
+        {
+          "id": "group-3",
+          "difficulty": 3,
+          "name": "_____ Babu",
+          "items": [
+            "Raja",
+            "Banarsi",
+            "Bambai ka",
+            "Chhote"
+          ]
+        },
+        {
+          "id": "group-4",
+          "difficulty": 4,
+          "name": "Films ft. Singers",
+          "items": [
+            "Badmaash Company",
+            "Shaapit",
+            "Patiala House",
+            "Loot"
+          ]
+        }
+      ],
+      "dailyMessage": "Meiyang Chang features in Badmaash Company \nAditya Narayan in Shaapit \nHard Kaur in Patiala House \nMika Singh in Loot"
     }
   ]
 }
