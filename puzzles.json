@@ -3284,6 +3284,57 @@
         }
       ],
       "dailyMessage": "Meiyang Chang features in Badmaash Company \nAditya Narayan in Shaapit \nHard Kaur in Patiala House \nMika Singh in Loot"
+    },
+    {
+      "id": "daily-2026-12-17",
+      "date": "2026-12-17",
+      "number": "064",
+      "groups": [
+        {
+          "id": "group-1",
+          "difficulty": 1,
+          "name": "Cast of Main Tera Hero",
+          "items": [
+            "Varun Dhawan",
+            "Ileana D'Cruz",
+            "Nargis Fakhri",
+            "Arunoday Singh"
+          ]
+        },
+        {
+          "id": "group-2",
+          "difficulty": 2,
+          "name": "Songs written by Gulzar",
+          "items": [
+            "Darling",
+            "Raat Ke Dhai Baje",
+            "Totey Udd Gaye",
+            "Sajde"
+          ]
+        },
+        {
+          "id": "group-3",
+          "difficulty": 3,
+          "name": "Songs written by Javed Akhtar",
+          "items": [
+            "Billo Rani",
+            "Ek Do Teen",
+            "Uff Teri Adaa",
+            "Mitwa"
+          ]
+        },
+        {
+          "id": "group-4",
+          "difficulty": 4,
+          "name": "Films where the same actor has played multiple roles",
+          "items": [
+            "What's Your Raashee?",
+            "Naya Din Nayi Raat",
+            "Mahaan",
+            "John Jani Janardhan"
+          ]
+        }
+      ]
     }
   ]
 }
