@@ -3335,6 +3335,58 @@
           ]
         }
       ]
+    },
+    {
+      "id": "daily-2026-12-18",
+      "date": "2026-12-18",
+      "number": "065",
+      "groups": [
+        {
+          "id": "group-1",
+          "difficulty": 1,
+          "name": "Ranveer Singh-Deepika Padukone Co-Starrers",
+          "items": [
+            "Goliyon Ki Raasleela Ram-Leela",
+            "Bajirao Mastani",
+            "Padmaavat",
+            "83"
+          ]
+        },
+        {
+          "id": "group-2",
+          "difficulty": 2,
+          "name": "Cast of Aamdani Atthanni Kharcha Rupaiya",
+          "items": [
+            "Govinda",
+            "Juhi Chawla",
+            "Tabu",
+            "Chandrachur Singh"
+          ]
+        },
+        {
+          "id": "group-3",
+          "difficulty": 3,
+          "name": "Cast of D-Day (2013)",
+          "items": [
+            "Irrfan Khan",
+            "Rishi Kapoor",
+            "Arjun Rampal",
+            "Shruti Haasan"
+          ]
+        },
+        {
+          "id": "group-4",
+          "difficulty": 4,
+          "name": "Lawyers from Bollywood Films",
+          "items": [
+            "Govind Srivastav",
+            "Deepak Sehgal",
+            "Saamiya Siddiqui",
+            "Jagdish Tyagi"
+          ]
+        }
+      ],
+      "dailyMessage": "Govind Srivastav - Damini\nDeepak Sehgal - Pink\nSaamiya Siddiqui - Veer Zaara\nJagdish Tyagi - Jolly LLB"
     }
   ]
 }
