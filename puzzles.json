@@ -3387,6 +3387,57 @@
         }
       ],
       "dailyMessage": "Govind Srivastav - Damini\nDeepak Sehgal - Pink\nSaamiya Siddiqui - Veer Zaara\nJagdish Tyagi - Jolly LLB"
+    },
+    {
+      "id": "daily-2026-12-19",
+      "date": "2026-12-19",
+      "number": "066",
+      "groups": [
+        {
+          "id": "group-1",
+          "difficulty": 1,
+          "name": "Cast of Dhoom 3",
+          "items": [
+            "Aamir Khan",
+            "Uday Chopra",
+            "Katrina Kaif",
+            "Abhishek Bachchan"
+          ]
+        },
+        {
+          "id": "group-2",
+          "difficulty": 2,
+          "name": "Cast of Baaghi (2016)",
+          "items": [
+            "Tiger Shroff",
+            "Shraddha Kapoor",
+            "Sudheer Babu",
+            "Shaurya Bharadwaj"
+          ]
+        },
+        {
+          "id": "group-3",
+          "difficulty": 3,
+          "name": "Films where a ghost is central to the story",
+          "items": [
+            "Paheli",
+            "Golmaal Again",
+            "Phillauri",
+            "Hello Brother"
+          ]
+        },
+        {
+          "id": "group-4",
+          "difficulty": 4,
+          "name": "Films ft. Ali Zafar",
+          "items": [
+            "Tere Bin Laden",
+            "London, Paris, New York",
+            "Mere Brother Ki Dulhan",
+            "Kill Dil"
+          ]
+        }
+      ]
     }
   ]
 }
