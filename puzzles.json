@@ -3438,6 +3438,57 @@
           ]
         }
       ]
+    },
+    {
+      "id": "daily-2026-12-20",
+      "date": "2026-12-20",
+      "number": "067",
+      "groups": [
+        {
+          "id": "group-1",
+          "difficulty": 1,
+          "name": "Cast of Ready",
+          "items": [
+            "Salman Khan",
+            "Asin Thottumkal",
+            "Paresh Rawal",
+            "Mahesh Manjrekar"
+          ]
+        },
+        {
+          "id": "group-2",
+          "difficulty": 2,
+          "name": "Cast of Ek Villain Returns",
+          "items": [
+            "John Abraham",
+            "Disha Patani",
+            "Arjun Kapoor",
+            "Tara Sutaria"
+          ]
+        },
+        {
+          "id": "group-3",
+          "difficulty": 3,
+          "name": "__________ Returns ",
+          "items": [
+            "Bhoothnath",
+            "Singham",
+            "Tanu Weds Manu",
+            "Fukrey"
+          ]
+        },
+        {
+          "id": "group-4",
+          "difficulty": 4,
+          "name": " India's official submissions for the Academy Awards",
+          "items": [
+            "Laapataa Ladies",
+            "Homebound",
+            "Earth",
+            "Peepli Live"
+          ]
+        }
+      ]
     }
   ]
 }
