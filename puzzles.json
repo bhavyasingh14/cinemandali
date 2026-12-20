@@ -3489,6 +3489,57 @@
           ]
         }
       ]
+    },
+    {
+      "id": "daily-2026-12-21",
+      "date": "2026-12-21",
+      "number": "068",
+      "groups": [
+        {
+          "id": "group-1",
+          "difficulty": 1,
+          "name": "Characters from Welcome (2007)",
+          "items": [
+            "Uday Shetty",
+            "Majnu Bhai",
+            "Dr. Ghungroo",
+            "Lucky"
+          ]
+        },
+        {
+          "id": "group-2",
+          "difficulty": 2,
+          "name": "Characters from Chak De! India",
+          "items": [
+            "Kabir Khan",
+            "Vidya Sharma",
+            "Komal Chautala",
+            "Bindiya Naik"
+          ]
+        },
+        {
+          "id": "group-3",
+          "difficulty": 3,
+          "name": "Films where boxing is central to the story ",
+          "items": [
+            "Mukkabaaz",
+            "Saala Khadoos",
+            "Toofaan",
+            "Mary Kom"
+          ]
+        },
+        {
+          "id": "group-4",
+          "difficulty": 4,
+          "name": "Films written by Salim-Javed",
+          "items": [
+            "Zanjeer",
+            "Sholay",
+            "Haathi Mere Saathi",
+            "Mr. India"
+          ]
+        }
+      ]
     }
   ]
 }
