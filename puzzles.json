@@ -3591,6 +3591,57 @@
           ]
         }
       ]
+    },
+    {
+      "id": "daily-2026-12-23",
+      "date": "2026-12-23",
+      "number": "070",
+      "groups": [
+        {
+          "id": "group-1",
+          "difficulty": 1,
+          "name": "Sports Dramas",
+          "items": [
+            "Dangal",
+            "Maidaan",
+            "Gold",
+            "Chhalaang"
+          ]
+        },
+        {
+          "id": "group-2",
+          "difficulty": 2,
+          "name": "Cast of Once Upon a Time in Mumbai Dobaara!",
+          "items": [
+            "Akshay Kumar",
+            "Imran Khan",
+            "Sonakshi Sinha",
+            "Sonali Bendre"
+          ]
+        },
+        {
+          "id": "group-3",
+          "difficulty": 3,
+          "name": "Cast of Satyaprem Ki Katha",
+          "items": [
+            "Kartik Aaryan",
+            "Kiara Advani",
+            "Supriya Pathak",
+            "Gajraj Rao"
+          ]
+        },
+        {
+          "id": "group-4",
+          "difficulty": 4,
+          "name": "Films where the main character is a taxi driver",
+          "items": [
+            "Raja Hindustani",
+            "Khaali Peeli",
+            "Sadak",
+            "Taxi No. 9211"
+          ]
+        }
+      ]
     }
   ]
 }
