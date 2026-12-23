@@ -3642,6 +3642,57 @@
           ]
         }
       ]
+    },
+    {
+      "id": "daily-2026-12-24",
+      "date": "2026-12-24",
+      "number": "071",
+      "groups": [
+        {
+          "id": "group-1",
+          "difficulty": 1,
+          "name": "Songs by Mohammed Rafi",
+          "items": [
+            "Kya Hua Tera Wada",
+            "Likhe Jo Khat Tujhe",
+            "Gulabi Aankhein",
+            "Ehsan Tera Hoga"
+          ]
+        },
+        {
+          "id": "group-2",
+          "difficulty": 2,
+          "name": "Cast of Mr.India",
+          "items": [
+            "Anil Kapoor",
+            "Sridevi",
+            "Satish Kaushik",
+            "Amrish Puri"
+          ]
+        },
+        {
+          "id": "group-3",
+          "difficulty": 3,
+          "name": "Movies where the main character is a photographer",
+          "items": [
+            "Photograph",
+            "Jaane Bhi Do Yaaro",
+            "Wake Up Sid",
+            "Heera Panna"
+          ]
+        },
+        {
+          "id": "group-4",
+          "difficulty": 4,
+          "name": "Actors who played cricketers in 83",
+          "items": [
+            "Saqib Saleem",
+            "Jatin Sarna",
+            "Ammy Virk",
+            "Tahir Raj Bhasin"
+          ]
+        }
+      ]
     }
   ]
 }
