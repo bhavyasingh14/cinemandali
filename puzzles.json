@@ -3693,6 +3693,57 @@
           ]
         }
       ]
+    },
+    {
+      "id": "daily-2026-12-25",
+      "date": "2026-12-25",
+      "number": "072",
+      "groups": [
+        {
+          "id": "group-1",
+          "difficulty": 1,
+          "name": "Cast of Kick",
+          "items": [
+            "Salman Khan",
+            "Jacqueline Fernandez",
+            "Nawazuddin Siddiqui",
+            "Randeep Hooda"
+          ]
+        },
+        {
+          "id": "group-2",
+          "difficulty": 2,
+          "name": "Nicknames from 3 Idiots",
+          "items": [
+            "Silencer",
+            "Virus",
+            "Millimetre",
+            "Rancho"
+          ]
+        },
+        {
+          "id": "group-3",
+          "difficulty": 3,
+          "name": "________ Jasoos",
+          "items": [
+            "Jagga",
+            "Bobby",
+            "Do",
+            "Gopichand"
+          ]
+        },
+        {
+          "id": "group-4",
+          "difficulty": 4,
+          "name": "Movies where the number in the title is a perfect square ",
+          "items": [
+            "Do Dooni Chaar",
+            "36 Chinatown",
+            "100 Days",
+            "16 December"
+          ]
+        }
+      ]
     }
   ]
 }
