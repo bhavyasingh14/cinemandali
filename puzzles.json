@@ -3744,6 +3744,57 @@
           ]
         }
       ]
+    },
+    {
+      "id": "daily-2026-12-26",
+      "date": "2026-12-26",
+      "number": "073",
+      "groups": [
+        {
+          "id": "group-1",
+          "difficulty": 1,
+          "name": "Cast of Lage Raho Munna Bhai",
+          "items": [
+            "Sanjay Dutt",
+            "Arshad Warsi",
+            "Vidya Balan",
+            "Boman Irani"
+          ]
+        },
+        {
+          "id": "group-2",
+          "difficulty": 2,
+          "name": "Aamir Khan-Juhi Chawla Co Starrers",
+          "items": [
+            "Qayamat Se Qayamat Tak",
+            "Hum Hain Rahi Pyar Ke",
+            "Ishq",
+            "Daulat Ki Jung"
+          ]
+        },
+        {
+          "id": "group-3",
+          "difficulty": 3,
+          "name": "Movies where the main character is a doctor",
+          "items": [
+            "Doctor G",
+            "Anand",
+            "Kabir Singh",
+            "Maine Pyaar Kyun Kiya?"
+          ]
+        },
+        {
+          "id": "group-4",
+          "difficulty": 4,
+          "name": "Birth Names of Famous Actors",
+          "items": [
+            "Muhammad Yusuf Khan",
+            "Mahjabeen Bano",
+            "Kumudlal Ganguly",
+            "Bhanurekha Ganesan"
+          ]
+        }
+      ]
     }
   ]
 }
