@@ -3795,6 +3795,57 @@
           ]
         }
       ]
+    },
+    {
+      "id": "daily-2026-12-27",
+      "date": "2026-12-27",
+      "number": "074",
+      "groups": [
+        {
+          "id": "group-1",
+          "difficulty": 1,
+          "name": "Cast of Baazigar",
+          "items": [
+            "Shah Rukh Khan",
+            "Kajol",
+            "Shilpa Shetty",
+            "Dalip Tahil"
+          ]
+        },
+        {
+          "id": "group-2",
+          "difficulty": 2,
+          "name": "Characters from Kapoor & Sons ",
+          "items": [
+            "Rahul Kapoor",
+            "Amarjeet Kapoor",
+            "Arjun Kapoor",
+            "Tia Malik"
+          ]
+        },
+        {
+          "id": "group-3",
+          "difficulty": 3,
+          "name": "Jai _______",
+          "items": [
+            "Kishen",
+            "Ho",
+            "Mummy Di",
+            "Gangaajal"
+          ]
+        },
+        {
+          "id": "group-4",
+          "difficulty": 4,
+          "name": "Actresses who have debuted opposite Salman Khan",
+          "items": [
+            "Bhagyashree",
+            "Raveena Tandon",
+            "Sonakshi Sinha",
+            "Daisy Shah"
+          ]
+        }
+      ]
     }
   ]
 }
