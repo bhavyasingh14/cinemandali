@@ -3846,6 +3846,57 @@
           ]
         }
       ]
+    },
+    {
+      "id": "daily-2026-12-28",
+      "date": "2026-12-28",
+      "number": "075",
+      "groups": [
+        {
+          "id": "group-1",
+          "difficulty": 1,
+          "name": "Cast of Fanaa",
+          "items": [
+            "Aamir Khan",
+            "Kajol",
+            "Rishi Kapoor",
+            "Tabu"
+          ]
+        },
+        {
+          "id": "group-2",
+          "difficulty": 2,
+          "name": "Cast of Atithi Tum Kab Jaoge?",
+          "items": [
+            "Ajay Devgn",
+            "Konkona Sen Sharma",
+            "Paresh Rawal",
+            "Satish Kaushik"
+          ]
+        },
+        {
+          "id": "group-3",
+          "difficulty": 3,
+          "name": "Cops from Rohit Shetty Directorials",
+          "items": [
+            "Sangram Bhalerao",
+            "Bajirao Singham",
+            "Shakti Shetty",
+            "Veer Sooryavanshi"
+          ]
+        },
+        {
+          "id": "group-4",
+          "difficulty": 4,
+          "name": "Characters from Raazi",
+          "items": [
+            "Sehmat",
+            "Iqbal Syed",
+            "Hidayat Khan",
+            "Khalid Mir"
+          ]
+        }
+      ]
     }
   ]
 }
