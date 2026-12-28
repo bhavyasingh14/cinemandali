@@ -3897,6 +3897,57 @@
           ]
         }
       ]
+    },
+    {
+      "id": "daily-2026-12-29",
+      "date": "2026-12-29",
+      "number": "076",
+      "groups": [
+        {
+          "id": "group-1",
+          "difficulty": 1,
+          "name": "Films ft. Rajesh Khanna",
+          "items": [
+            "Aradhana",
+            "Ittefaq",
+            "Kati Patang",
+            "Daag: A Poem of Love"
+          ]
+        },
+        {
+          "id": "group-2",
+          "difficulty": 2,
+          "name": "Hum ________",
+          "items": [
+            "Dono",
+            "Tum",
+            "Hindustani",
+            "Se Badhkar Kaun"
+          ]
+        },
+        {
+          "id": "group-3",
+          "difficulty": 3,
+          "name": "Cast of Krrish",
+          "items": [
+            "Hrithik Roshan",
+            "Priyanka Chopra Jonas",
+            "Rekha",
+            "Naseeruddin Shah"
+          ]
+        },
+        {
+          "id": "group-4",
+          "difficulty": 4,
+          "name": "Actors who own Production Houses",
+          "items": [
+            "Alia Bhatt",
+            "Kriti Sanon",
+            "John Abraham",
+            "Akshay Kumar"
+          ]
+        }
+      ]
     }
   ]
 }
