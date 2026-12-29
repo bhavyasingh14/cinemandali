@@ -3948,6 +3948,57 @@
           ]
         }
       ]
+    },
+    {
+      "id": "daily-2026-12-30",
+      "date": "2026-12-30",
+      "number": "077",
+      "groups": [
+        {
+          "id": "group-1",
+          "difficulty": 1,
+          "name": "Films with a year in their title",
+          "items": [
+            "1942: A Love Story",
+            "1947 Earth",
+            "1920 London",
+            "1921"
+          ]
+        },
+        {
+          "id": "group-2",
+          "difficulty": 2,
+          "name": "Cast of Bobby",
+          "items": [
+            "Rishi Kapoor",
+            "Dimple Kapadia",
+            "Pran",
+            "Prem Chopra"
+          ]
+        },
+        {
+          "id": "group-3",
+          "difficulty": 3,
+          "name": "Film Titles with a doubled vowel ",
+          "items": [
+            "Queen",
+            "Dhoom",
+            "Loot",
+            "Bhoot"
+          ]
+        },
+        {
+          "id": "group-4",
+          "difficulty": 4,
+          "name": "Actors whose names mean lotus",
+          "items": [
+            "Kamal Haasan",
+            "Pankaj Tripathi",
+            "Rajiv Kapoor",
+            "Padmini Kolhapure"
+          ]
+        }
+      ]
     }
   ]
 }
