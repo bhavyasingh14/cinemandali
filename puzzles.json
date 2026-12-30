@@ -3999,6 +3999,57 @@
           ]
         }
       ]
+    },
+    {
+      "id": "daily-2026-12-31",
+      "date": "2026-12-31",
+      "number": "078",
+      "groups": [
+        {
+          "id": "group-1",
+          "difficulty": 1,
+          "name": "Gulzar Directorials",
+          "items": [
+            "Aandhi",
+            "Koshish",
+            "Angoor",
+            "Mere Apne"
+          ]
+        },
+        {
+          "id": "group-2",
+          "difficulty": 2,
+          "name": "Vishal Bhardwaj - Rekha Bhardwaj Songs",
+          "items": [
+            "Namak Ishq Ka",
+            "Oye Boy Charlie",
+            "Mere Miyan Gaye England",
+            "Raat Ke Dhai Baje"
+          ]
+        },
+        {
+          "id": "group-3",
+          "difficulty": 3,
+          "name": "Meghna Gulzar Directorials",
+          "items": [
+            "Talvar",
+            "Daayra",
+            "Chhapaak",
+            "Sam Bahadur"
+          ]
+        },
+        {
+          "id": "group-4",
+          "difficulty": 4,
+          "name": "Songs with a Bird in its Title",
+          "items": [
+            "Totey Ud Gaye",
+            "Morni Banke",
+            "Kabootar Ja Ja Ja",
+            "Koyal Si Teri Boli"
+          ]
+        }
+      ]
     }
   ]
 }
