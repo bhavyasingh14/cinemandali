@@ -4050,6 +4050,58 @@
           ]
         }
       ]
+    },
+    {
+      "id": "daily-2027-01-01",
+      "date": "2027-01-01",
+      "number": "079",
+      "groups": [
+        {
+          "id": "group-1",
+          "difficulty": 1,
+          "name": "Farah Khan Directorials",
+          "items": [
+            "Om Shanti Om",
+            "Tees Maar Khan",
+            "Main Hoon Na",
+            "Happy New Year"
+          ]
+        },
+        {
+          "id": "group-2",
+          "difficulty": 2,
+          "name": "Songs from Happy New Year",
+          "items": [
+            "Lovely",
+            "India Waale",
+            "Manwa Laage",
+            "Satakli"
+          ]
+        },
+        {
+          "id": "group-3",
+          "difficulty": 3,
+          "name": "Supporting Cast from Happy New Year",
+          "items": [
+            "Jackie Shroff",
+            "Daisy Irani",
+            "Anupam Kher",
+            "Sarah-Jane Dias"
+          ]
+        },
+        {
+          "id": "group-4",
+          "difficulty": 4,
+          "name": "Actors referenced in the song Sharabi from Happy New Year",
+          "items": [
+            "Govinda",
+            "Jeetendra",
+            "Bachchan",
+            "Dharmendra"
+          ]
+        }
+      ],
+      "dailyMessage": "Happy New Year to our Mandali from team CineMandali!\nA Happy New Year themed puzzle today!"
     }
   ]
 }
