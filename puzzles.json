@@ -4102,6 +4102,57 @@
         }
       ],
       "dailyMessage": "Happy New Year to our Mandali from team CineMandali!\nA Happy New Year themed puzzle today!"
+    },
+    {
+      "id": "daily-2027-01-02",
+      "date": "2027-01-02",
+      "number": "080",
+      "groups": [
+        {
+          "id": "group-1",
+          "difficulty": 1,
+          "name": "Cast of Shaan (1980)",
+          "items": [
+            "Sunil Dutt",
+            "Shashi Kapoor",
+            "Amitabh Bachchan",
+            "Shatrughan Sinha"
+          ]
+        },
+        {
+          "id": "group-2",
+          "difficulty": 2,
+          "name": "Movies around Mahatma Gandhi",
+          "items": [
+            "Road to Sangam",
+            "Gandhi, My Father",
+            "Lage Raho Munna Bhai",
+            "Maine Gandhi Ko Nahin Mara"
+          ]
+        },
+        {
+          "id": "group-3",
+          "difficulty": 3,
+          "name": "bollywood actresses who debuted with south indian movies",
+          "items": [
+            "Deepika Padukone",
+            "Disha Patani",
+            "Ileana D'Cruz",
+            "Taapsee Pannu"
+          ]
+        },
+        {
+          "id": "group-4",
+          "difficulty": 4,
+          "name": "Award Winning Hindi Short Films",
+          "items": [
+            "Bebaak",
+            "Chutney",
+            "Juice",
+            "Devi"
+          ]
+        }
+      ]
     }
   ]
 }
